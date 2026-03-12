@@ -19,18 +19,17 @@ The app is available from http://localhost:4567
 ## Run locally
 Use `uv` to setup the dependencies
 ```bash
-uv venv
 uv sync
 ```
 
 To run the app locally use
 ```bash
-marimo run src/app.py 
+uv run marimo run src/app.py 
 ```
 
 To modify the app use
 ```bash
-marimo edit src/app.py
+uv run marimo edit src/app.py
 ```
 ## License
 
