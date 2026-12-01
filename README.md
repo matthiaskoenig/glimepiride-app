@@ -1,5 +1,5 @@
 # Glimepiride Web Application "Digital Twin"
-This repository contains the code of the digital twin web application of glimepiride available at [https://glimepiride.de](https://glimepiride.de).
+This repository contains the code of the digital twin web application of glimepiride in marimo. This repository is deprecated, the current version is available from [https://matthiaskoenig.github.io/glimepiride-model/](https://matthiaskoenig.github.io/glimepiride-model/).
 
 ![Webapp Screenshot](./images/glimepiride_webapp.png)
 
